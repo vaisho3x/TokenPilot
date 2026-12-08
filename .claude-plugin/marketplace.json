@@ -1,0 +1,14 @@
+{
+  "name": "tokenpilot-marketplace",
+  "owner": {
+    "name": "Vaishnavi Naidu"
+  },
+  "plugins": [
+    {
+      "name": "tokenpilot",
+      "source": "./",
+      "description": "Local execution diagnostics",
+      "version": "2.1.0"
+    }
+  ]
+}

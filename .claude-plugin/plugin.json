@@ -1,0 +1,8 @@
+{
+  "name": "tokenpilot",
+  "version": "2.1.0",
+  "description": "Local execution diagnostics for Claude Code",
+  "author": {
+    "name": "Vaishnavi Naidu"
+  }
+}
